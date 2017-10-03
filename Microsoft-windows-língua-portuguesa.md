@@ -19,18 +19,22 @@ Em alguns momentos nos precisaremos editar alguns arquivos das mais variadas ext
 
 * Baixar Notepad++
 
-## Geração do projeto utilizando o arquétipo do OpenBDT
+## Projeto utilizando o arquétipo do OpenBDT
 
 * Baixar arquétipo OpenBDT 
 * Instalar o arquétipo
 * Gerando o primeiro projeto
 * Estudando O Exemplo que acompanha o arquétipo
 
- ## Para Aprender mais sobre o Framework OpenBDT visite o site
+## Site
+
+Para Aprender mais sobre o Framework OpenBDT visite o site
 
 * site open bdt
 
-## O projeto OpenDT e totalmente gratuito e de código aberto faça seu garfo e contribua com a comunidade, você pode optimizar o código criar seu próprio modulo etc. 
+## Como o nome diz Open
+
+O projeto FrameWork OpenDT é gratuito e de código aberto faça seu garfo e contribua com a comunidade, você pode optimizar o partes de código para determinadas situações especificas, criar seu próprio modulo etc. são infinitas as possibilidades.  
 
 * site open bdt / criando módulos 
 
