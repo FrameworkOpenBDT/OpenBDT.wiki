@@ -1,14 +1,14 @@
 
 
 
-## Welcome to the OpenBDT wiki!                                                                               
-## Bem-vindo ao wiki do OpenBDT!
-
+## Welcome to the OpenBDT wiki!    
 
 ### Select the operating system used
 
 * Distribuições Linux
 * Microsoft Windows
+                                                                           
+## Bem-vindo ao wiki do OpenBDT!
 
 ### Selecione o sistema operacional utilizado.
 
