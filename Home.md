@@ -1,6 +1,8 @@
 
+
+
 #Welcome to the OpenBDT wiki!                      
-                                                                                 *Logo imagem, image icon*
+                                                                      
 #Bem-vindo ao wiki do OpenBDT!
 
 
