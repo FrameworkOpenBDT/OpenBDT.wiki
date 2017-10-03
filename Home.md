@@ -5,12 +5,12 @@
 
 ### Select the operating system used
 
-* Distribuições Linux
-* Microsoft Windows
+* Linux distributions
+* Microsoft windows
                                                                            
 ## Bem-vindo ao wiki do OpenBDT!
 
 ### Selecione o sistema operacional utilizado.
 
-* Distribuições Linux
-* Microsoft Windows
+* Distribuições linux
+* Microsoft windows
