@@ -1,6 +1,8 @@
 ## Introdução
 
-  Iremos utilizar o archetype do Framework para construir nosso projeto, um archetype cria um protótipo de projeto a partir de um modelo escolhido.
+  O OpenBDT e um framework para automação gratuito e de código aberto, você poderá baixar, modificar, estudar, construir seus  plug-ins e etc.
+  Para mais informações visite nosso [site](http://OpenBDT.io).
+
 
 ## Pré requisitos
    
@@ -13,7 +15,7 @@
  * [Eclipse ide](https://www.eclipse.org/downloads/) 
  * [Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/downloads)
 
-## Baixando o archetype
+## Baixando o Source Code
 
    Iremos começar clonando um repositório GIT em nossa máquina.
 
