@@ -31,9 +31,9 @@
    * Clique em "**import**".
    * Selecione "**maven**".
    * Clique em "**existem maven projects into workspace**".
-   * Clique em browser e procure pelo projeto que foi criado então "**selecionar pom**".
+   * Clique em browser e procure pelo projeto que foi baixado então "**selecionar pom**"(Obs: selecione todos os pom's para que todos os módulos sejam carregados em sua Workspace).
    * Clique em "**ok**".
-   * Espere até que o eclipse termine o carregamento e construção, após isto seu projeto esta pronto para uso.
+   * Espere até que o eclipse termine o carregamento e construção, após isto seus códigos estão prontos para uso.
 
 ## Como usar o Framework OpenBDT ?
 
