@@ -37,4 +37,4 @@
 
 ## Como usar o Framework OpenBDT ?
 
-  * [[Primeira Automação | Executando a primeira automação com o OpenBDT]].
+  * [Primeira Automação](https://github.com/OpenBDT/archetype/wiki/Executando-a-primeira-automa%C3%A7%C3%A3o-com-o-OpenBDT).
