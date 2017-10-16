@@ -19,37 +19,9 @@
 
    Iremos começar clonando um repositório GIT em nossa máquina.
 
-   (Obs: recomendamos que crie no caminho **C:\User\My.USER\Archetype**).
+   (Obs: recomendamos que crie no caminho **C:\User\My.USER\SourceCode\OpenBDT**).
 
-   Use o comando **git clone https://github.com/OpenBDT/archetype.git**  
-
-## Instalação
-
-   Para a instalação do archetype execute os comandos "**cd pasta_repositorio_clonado_do_archetype**", dentro desta pasta execute o comando "**mvn clean install -DskipTests=true**".
-
-   Isso ira instalar o archetype em seu catalogo local.
-
-## Reutilização do archetype
-   
-   Para que você possa reutilizar o archetype em outras máquinas sem precisar baixá-lo novamente da web exclua a pasta "*target*" que foi gerada durante a instalação, dentro do diretório que executou o comando de instalação execute o comando "**rm -vrf target**".
-
-## Criação do projeto via archetype
-
-   Com o archetype instalado em nosso catalogo criaremos um maven project, abra o git bash no diretório que deseja criar o projeto e execute o comando "**mvn archetype:generate -DarchetypeCatalog=local**" 
-
-   * Sera apresentado sua lista de catálogos escolha o *__io.openBDT__* para isso basta digitar o id que aparece na frente de *__OpenBDT__* e teclar enter. 
-
-   * Em "**groupId**" colocaremos o id de nosso projeto, por exemplo *__br.com.meu.projeto__*, ele consiste em "__*domínio + nome da empresa*__" 
- 
-   * O "**ArtifactId**" é sera o nome de seu projeto. 
-
-   * Sua "**version**" consiste em qual versão seu código está exemplos  "1.0" , "1.2" , "1.8" etc.  
-
-   * "**Package**" deixaremos em branco apenas teclaremos enter.
-
-   * Confira todos os dados caso estejam corretos apenas tecle "**Y**" e enter. 
-
-   Com isso seu projeto esta gerado. 
+   Use o comando **git clone https://github.com/OpenBDT/OpenBDT.git**  
 
 ## Importando o projeto no eclipse 
 
