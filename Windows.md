@@ -39,4 +39,4 @@
  
    (Obs: para o tutorial de automação nos iremos apenas manipular conteúdos na pasta "**sample-master**" atenha-se somente a ela neste tutorial de automação).
 
-  * [Primeira Automação](https://github.com/OpenBDT/archetype/wiki/Executando-a-primeira-automa%C3%A7%C3%A3o-com-o-OpenBDT).
+  * [Primeira Automação](https://github.com/OpenBDT/archetype/wiki/Compreendendo-e-executando-exemplo-de-automa%C3%A7%C3%A3o).
