@@ -6,14 +6,14 @@
 
 ## Pré requisitos
    
-  Você precisará ter instalado e configurado em sua máquina, (alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
+  Você precisará ter instalado e configurado em sua máquina: (Obs: alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
  
- * [Java JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) ou superior. 
- * [GIT 2.14.1](https://git-for-windows.github.io/) ou superior. 
- * [Google Chrome 61.03](https://www.google.com.br/chrome/browser/desktop/index.html) ou superior.
- * [Apache Maven 3.5](https://maven.apache.org/download.cgi) ou superior.
- * [Eclipse ide](https://www.eclipse.org/downloads/) 
- * [Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/downloads)
+ * [[ Java JDK 1.8 | Baixando, configurando e instalando  Java JDK 1.8 ]].
+ * [[ GIT 2.14.1 | Baixando e  instalando GIT 2.14.1.]].
+ * [[Apache Maven 3.5 | Baixando e configurando Apache Maven 3.5 ]].
+ * [[ide | IDE ]].
+ * [[Google Chrome | Google Chrome]].
+ * [[Chrome Driver | Chrome Driver ]].
 
 ## Baixando o Source Code
 
