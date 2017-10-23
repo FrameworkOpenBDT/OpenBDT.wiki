@@ -21,7 +21,7 @@
 
    (Obs: recomendamos que crie no caminho **C:\User\My.USER\SourceCode\OpenBDT**).
 
-   Use o comando 'git clone https://github.com/OpenBDT/OpenBDT.git' 
+   Use o comando 'git clone https ://github.com/OpenBDT/OpenBDT.git' 
 
 ## Importando o projeto no eclipse 
 
