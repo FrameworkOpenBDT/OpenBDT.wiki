@@ -8,12 +8,12 @@
    
   Você precisará ter instalado e configurado em sua máquina: (Obs: alguns destes recursos não necessitam de uma instalação apenas se fazendo necessário seu download e configurações). 
  
- * [[ Java JDK 1.8 | Baixando, configurando e instalando  Java JDK 1.8 ]].
- * [[ GIT 2.14.1 | Baixando e  instalando GIT 2.14.1.]].
- * [[Apache Maven 3.5 | Baixando e configurando Apache Maven 3.5 ]].
- * [[ide | IDE ]].
- * [[Google Chrome | Google Chrome]].
- * [[Chrome Driver | Chrome Driver ]].
+ * [[ Java JDK 1.8 |https://github.com/OpenBDT/archetype/wiki/Baixando%2C-configurando-e-instalando--Java-JDK-1.8]].
+ * [[ GIT 2.14.1 |https://github.com/OpenBDT/archetype/wiki/Baixando-e--instalando-GIT-2.14.1.]].
+ * [[Apache Maven 3.5 |https://github.com/OpenBDT/archetype/wiki/Baixando-e-configurando-Apache-Maven-3.5]].
+ * [[IDE |https://github.com/OpenBDT/archetype/wiki/IDE]].
+ * [[Google Chrome |https://github.com/OpenBDT/archetype/wiki/Google-Chrome]].
+ * [[Chrome Driver |https://github.com/OpenBDT/archetype/wiki/Chrome-Driver]].
 
 ## Baixando o Source Code
 
